@@ -1,0 +1,139 @@
+# Journal metrics shown as tags under each paper (one entry per journal, shared by all its papers).
+# Fill in from the latest JCR and 中科院分区表; leave a field empty ("") to hide that tag.
+#   cas:   中科院分区, e.g. "1区" / "2区"     cas_top: true for Top 期刊
+#   jcr:   JCR quartile, e.g. "Q1"
+#   if:    impact factor, e.g. "5.1"
+#   year:  edition the numbers come from, e.g. "2025" (shown in the tag tooltip)
+# Key must match the "venue" field in publications.yaml exactly.
+"International Journal of Geographical Information Science":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""
+"Scientific Data":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""
+"Urban Forestry & Urban Greening":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""
+"Land":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""
+"Habitat International":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""
+"Journal of Urban Management":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""
+"IEEE Transactions on Geoscience and Remote Sensing":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""
+"Journal of Transport Geography":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""
+"Travel Behaviour and Society":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""
+"Geography and Sustainability":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""
+"International Journal of Applied Earth Observation and Geoinformation":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""
+"Remote Sensing":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""
+"ISPRS International Journal of Geo-Information":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""
+"Building and Environment":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""
+"GIScience & Remote Sensing":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""
+"IEEE Transactions on Intelligent Transportation Systems":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""
+"IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""
+"IEEE Geoscience and Remote Sensing Letters":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""
+"Sustainability":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""
+"International Journal of Remote Sensing":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""
+"Acta Geodaetica et Cartographica Sinica":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""
+"Earth Science Informatics":
+  cas: ""
+  cas_top: false
+  jcr: ""
+  if: ""
+  year: ""

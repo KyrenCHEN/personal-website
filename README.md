@@ -1,6 +1,6 @@
 # Pengfei Chen · Academic Homepage
 
-Bilingual (English / 中文) faculty website built with [Hugo](https://gohugo.io) (≥ 0.156) and deployed on [Netlify](https://www.netlify.com). Self-contained: all templates live in `layouts/`, no external theme.
+Bilingual (中文 default at `/`, English at `/en/`) faculty website built with [Hugo](https://gohugo.io) (≥ 0.156) and deployed on [Netlify](https://www.netlify.com). Self-contained: all templates live in `layouts/`, no external theme.
 
 Pages: Home · Publications (filter + search) · News · CV.
 Desktop uses a sticky profile sidebar; phones get a single column with a bottom tab bar.
@@ -9,7 +9,7 @@ Desktop uses a sticky profile sidebar; phones get a single column with a bottom 
 
 Profile (photo with animated contour halo, coordinates, local time) → lede + short bio → Updates (`data/updates.yaml`) → Research topics → Latest News → Recent Publications → Talks (`data/talks.yaml`, hidden while empty) → Contact.
 
-Headings use Newsreader (self-hosted, SIL OFL, `static/fonts/`); body text uses system fonts, so Chinese renders with PingFang / Microsoft YaHei.
+Headings use Newsreader for Latin and Noto Serif SC (思源宋体) for Chinese, both self-hosted under `static/fonts/` (SIL OFL). Noto Serif SC is split into unicode-range chunks, so browsers download only the characters on the page. Body text uses system fonts (PingFang / Microsoft YaHei).
 
 ## Edit profile content
 
@@ -17,6 +17,7 @@ Headings use Newsreader (self-hosted, SIL OFL, `static/fonts/`); body text uses 
 |---|---|
 | `data/zh.yaml`, `data/en.yaml` | Name, bio, research interests, education, appointments, grants, awards, courses, recruitment, office address |
 | `data/publications.yaml` | Journal articles (shared by both languages; `*` marks corresponding author; optional `doi`) |
+| `data/journals.yaml` | Journal metrics shown as tags (中科院分区, JCR quartile, IF); one entry per journal |
 | `data/site.yaml` | Email, phone, photo, CV, academic profile links (Google Scholar / ORCID …) |
 | `static/images/` | Portrait — add `avatar.jpg` (4:5) and update `photo` in `data/site.yaml` |
 

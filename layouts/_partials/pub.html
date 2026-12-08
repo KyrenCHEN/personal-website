@@ -11,8 +11,20 @@
   <div class="pub__body">
     <p class="pub__title">{{ with $url }}<a href="{{ . }}" rel="noopener" target="_blank">{{ end }}{{ $p.title }}{{ with $url }}</a>{{ end }}</p>
     <p class="pub__auth">{{ $a | safeHTML }}</p>
-    <p class="pub__venue"><em>{{ $p.venue }}</em>{{ with $p.details }}, {{ . }}{{ end }}{{ if not $.n }} · {{ $p.year }}{{ end }}
-      {{- range $p.tags }} <span class="badge">{{ . }}</span>{{ end }}</p>
-    {{ partial "reslinks.html" (dict "m" $p) }}
+    <p class="pub__venue"><em>{{ $p.venue }}</em>{{ with $p.details }}, {{ . }}{{ end }}{{ if not $.n }} · {{ $p.year }}{{ end }}</p>
+    {{- $j := index hugo.Data.journals $p.venue | default (dict) }}
+    {{- $first := false }}{{ $corr := false }}
+    {{- range hugo.Data.site.highlight }}{{ if hasPrefix $p.authors . }}{{ $first = true }}{{ end }}{{ if in $p.authors (print . "*") }}{{ $corr = true }}{{ end }}{{ end }}
+    <div class="ptags">
+      {{- if $first }}<span class="ptag ptag--role">{{ i18n "first_author" }}</span>{{ end }}
+      {{- if $corr }}<span class="ptag ptag--role">{{ i18n "corresponding" }}</span>{{ end }}
+      {{- with $j }}
+        {{- with .cas }}<span class="ptag ptag--cas" title="{{ i18n "cas_title" }}{{ with $j.year }} {{ . }}{{ end }}">{{ i18n "cas_label" }} {{ . }}{{ if $j.cas_top }} Top{{ end }}</span>{{ end }}
+        {{- with .jcr }}<span class="ptag" title="Journal Citation Reports{{ with $j.year }} {{ . }}{{ end }}">JCR {{ . }}</span>{{ end }}
+        {{- with .if }}<span class="ptag ptag--if" title="Impact Factor{{ with $j.year }} {{ . }}{{ end }}">IF {{ . }}</span>{{ end }}
+      {{- end }}
+      {{- range $p.tags }}<span class="ptag">{{ . }}</span>{{ end }}
+      {{ partial "reslinks.html" (dict "m" $p) }}
+    </div>
   </div>
 </li>
