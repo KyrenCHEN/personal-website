@@ -25,7 +25,19 @@
     {{- $txt := (index $u $lang) | default $u.zh | markdownify }}
     <li class="t-{{ $u.type | default "paper" }}{{ if eq $i 0 }} is-new{{ end }}{{ if ge $i 5 }} is-extra{{ end }}">
       <time class="mono">{{ $u.date }}</time>
-      <p>{{ with $u.url }}<a href="{{ if hasPrefix . "/" }}{{ relLangURL (strings.TrimPrefix "/" .) }}{{ else }}{{ . }}{{ end }}">{{ $txt }}</a>{{ else }}{{ $txt }}{{ end }}</p>
+      <div class="upd">
+        <p>{{ with $u.url }}<a href="{{ if hasPrefix . "/" }}{{ relLangURL (strings.TrimPrefix "/" .) }}{{ else }}{{ . }}{{ end }}">{{ $txt }}</a>{{ else }}{{ $txt }}{{ end }}</p>
+        {{- $post := cond (and $u.url (hasPrefix $u.url "/")) (site.GetPage (strings.TrimSuffix "/" $u.url)) nil }}
+        {{- with $post }}{{ with .Params.abstract }}
+        <details class="upd__abs">
+          <summary>{{ i18n "abstract" }}</summary>
+          <div class="upd__body">
+            {{- with $post.Resources.GetMatch "cover.*" }}{{ $t := .Fill "480x300 webp Center" }}<a class="upd__fig" href="{{ $post.RelPermalink }}"><img src="{{ $t.RelPermalink }}" width="{{ $t.Width }}" height="{{ $t.Height }}" alt="" loading="lazy"></a>{{ end }}
+            <p>{{ . | markdownify }}</p>
+          </div>
+        </details>
+        {{- end }}{{ end }}
+      </div>
     </li>
     {{- end }}
   </ol>

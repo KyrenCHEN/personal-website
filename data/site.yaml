@@ -1,5 +1,5 @@
 # Shared across both languages.
-email: sges@mail.sysu.edu.cn      # school mailbox from the SYSU profile; replace with a personal address if preferred
+email: chenpf9@mail.sysu.edu.cn   # corresponding-author address used in recent papers
 phone: "+86-756-3668354"
 photo: images/avatar.webp
 cv:                               # files in static/uploads/; leave empty to hide the button
