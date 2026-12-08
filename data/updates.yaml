@@ -6,19 +6,29 @@
   zh: 主持中山大学医工融合种子基金项目“融合遥感与地理信息技术的城市眼健康环境暴露评估与干预机制研究”启动
   en: Started PI project on urban eye-health environmental exposure (SYSU Medicine–Engineering Integration Seed Fund)
 - date: "2025.09"
-  type: grant
-  zh: 技术服务项目“多城市眼健康环境风险指标计算与街景可视化制图服务”启动
-  en: Started technical service project on multi-city eye-health environmental risk indicators and street-view mapping
-- date: "2025"
-  type: paper
-  zh: 季节性绿视率数据集论文发表于 *Scientific Data*
-  en: Seasonal Green View Index dataset published in *Scientific Data*
-  url: /news/2025-scidata-gvi/
-- date: "2025"
   type: paper
   zh: 城市可达性 CBA 模型论文发表于 *IJGIS*
   en: Cost-balanced accessibility (CBA) model published in *IJGIS*
   url: /news/2025-ijgis-cba/
+- date: "2025.09"
+  type: grant
+  zh: 技术服务项目“多城市眼健康环境风险指标计算与街景可视化制图服务”启动
+  en: Started technical service project on multi-city eye-health environmental risk indicators and street-view mapping
+- date: "2025.07"
+  type: paper
+  zh: 季节性绿视率数据集论文被 *Scientific Data* 接收
+  en: Seasonal Green View Index dataset accepted in *Scientific Data*
+  url: /news/2025-scidata-gvi/
+- date: "2025.05"
+  type: paper
+  zh: 卫星遥感监测街道可见绿化论文发表于 *Urban Forestry & Urban Greening*
+  en: Monitoring street greenery from satellites, published in *Urban Forestry & Urban Greening*
+  url: /news/2025-ufug-street-greenery/
+- date: "2025.03"
+  type: paper
+  zh: 全国 368 个城市绿地服务能力评价论文发表于 *Land*
+  en: Urban green space serviceability across 368 Chinese cities, published in *Land*
+  url: /news/2025-land-ugs-serviceability/
 - date: "2025"
   type: award
   zh: 获国际城市信息学会 Smart City Technology Innovation Award 铜奖

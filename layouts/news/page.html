@@ -12,8 +12,12 @@
     <figure class="media">
       {{- if eq .MediaType.SubType "svg" }}<img src="{{ .RelPermalink }}" alt="">
       {{- else }}{{ $img := .Resize "1440x webp" }}<img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="">{{ end }}
+      {{- with $.Params.cover_caption }}<figcaption>{{ i18n "fig_source" }}：{{ . | markdownify }}</figcaption>{{ end }}
     </figure>
     {{- end }}{{ end }}
+    {{- with .Params.abstract }}
+    <section class="abs"><h2>{{ i18n "abstract" }}</h2>{{ . | markdownify }}</section>
+    {{- end }}
     {{ .Content }}
   </div>
   <nav class="postnav">

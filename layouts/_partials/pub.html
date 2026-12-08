@@ -16,7 +16,7 @@
     {{- $first := false }}{{ $corr := false }}
     {{- range hugo.Data.site.highlight }}{{ if hasPrefix $p.authors . }}{{ $first = true }}{{ end }}{{ if in $p.authors (print . "*") }}{{ $corr = true }}{{ end }}{{ end }}
     <div class="ptags">
-      {{- if $first }}<span class="ptag ptag--role">{{ i18n "first_author" }}</span>{{ end }}
+      {{- if $p.cofirst }}<span class="ptag ptag--role">{{ i18n "cofirst" }}</span>{{ else if $first }}<span class="ptag ptag--role">{{ i18n "first_author" }}</span>{{ end }}
       {{- if $corr }}<span class="ptag ptag--role">{{ i18n "corresponding" }}</span>{{ end }}
       {{- with $j }}
         {{- with .cas }}<span class="ptag ptag--cas" title="{{ i18n "cas_title" }}{{ with $j.year }} {{ . }}{{ end }}">{{ i18n "cas_label" }} {{ . }}{{ if $j.cas_top }} Top{{ end }}</span>{{ end }}
