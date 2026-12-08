@@ -15,8 +15,7 @@
     {{- $j := index hugo.Data.journals $p.venue | default (dict) }}
     {{- $first := false }}{{ $corr := false }}
     {{- range hugo.Data.site.highlight }}{{ if hasPrefix $p.authors . }}{{ $first = true }}{{ end }}{{ if in $p.authors (print . "*") }}{{ $corr = true }}{{ end }}{{ end }}
-    {{- if or $first $corr $j.cas $j.jcr $j.if $p.tags }}
-    <p class="ptags">
+    <div class="ptags">
       {{- if $first }}<span class="ptag ptag--role">{{ i18n "first_author" }}</span>{{ end }}
       {{- if $corr }}<span class="ptag ptag--role">{{ i18n "corresponding" }}</span>{{ end }}
       {{- with $j }}
@@ -25,8 +24,7 @@
         {{- with .if }}<span class="ptag ptag--if" title="Impact Factor{{ with $j.year }} {{ . }}{{ end }}">IF {{ . }}</span>{{ end }}
       {{- end }}
       {{- range $p.tags }}<span class="ptag">{{ . }}</span>{{ end }}
-    </p>
-    {{- end }}
-    {{ partial "reslinks.html" (dict "m" $p) }}
+      {{ partial "reslinks.html" (dict "m" $p) }}
+    </div>
   </div>
 </li>
