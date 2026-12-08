@@ -22,7 +22,7 @@
   --warm: #e8590c;
   --cjk: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Source Han Sans SC";
   --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, var(--cjk), sans-serif;
-  --serif: "Newsreader", "Iowan Old Style", Georgia, var(--cjk), serif;
+  --serif: "Newsreader", "Iowan Old Style", Georgia, "Noto Serif SC Web", "Songti SC", "STSong", serif;
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, var(--cjk), monospace;
   --ease: cubic-bezier(.22, 1, .36, 1);
   --pad: 20px;
@@ -128,11 +128,11 @@ h1, h2, h3 { margin: 0; font-weight: 600; line-height: 1.25; }
 .intro__id .id__geo { justify-content: center; }
 .intro__id .links { justify-content: center; margin-top: 20px; flex-wrap: wrap; }
 .lede { margin: 0 0 18px; font: 500 1.5rem/1.32 var(--serif); letter-spacing: -.012em; color: var(--ink); text-wrap: balance; }
-html[lang^="zh"] .lede { font-size: 1.22rem; line-height: 1.65; letter-spacing: 0; text-wrap: pretty; }
+html[lang^="zh"] .lede { font-size: 1.3rem; line-height: 1.6; letter-spacing: .01em; text-wrap: pretty; }
 .lede p { margin: 0; }
 
 .lede em { font-style: italic; font-weight: 500; color: var(--accent); }
-html[lang^="zh"] .lede em { font-style: normal; color: var(--ink); background: linear-gradient(transparent 62%, rgba(35, 72, 216, .16) 62%); padding: 0 1px; }
+html[lang^="zh"] .lede em { font-style: normal; font-weight: 600; color: var(--accent); background: linear-gradient(transparent 66%, rgba(35, 72, 216, .14) 66%); padding: 0 2px; }
 
 .stats { display: grid; grid-template-columns: repeat(2, 1fr); margin: 28px 0 0; border-top: 1px solid var(--line); }
 .stats > div { padding: 10px 0 8px; border-bottom: 1px solid var(--line); }
@@ -206,6 +206,11 @@ html[lang^="zh"] .lede em { font-style: normal; color: var(--ink); background: l
 .pub__auth b { font-weight: 600; color: var(--ink); }
 .pub__venue { font-size: .82rem; line-height: 1.5; color: var(--muted); }
 .pub__venue em { color: var(--ink-2); font-style: italic; }
+.ptags { display: flex; flex-wrap: wrap; gap: 4px; margin: 8px 0 0 !important; }
+.ptag { display: inline-flex; align-items: center; height: 20px; padding: 0 6px; border-radius: 4px; border: 1px solid var(--line); font: 500 .7rem/1 var(--sans); color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.ptag--role { border-color: transparent; background: var(--accent-bg); color: var(--accent); }
+.ptag--cas { border-color: transparent; background: #fff1e8; color: #b8470b; }
+.ptag--if { font-family: var(--mono); }
 .badge { display: inline-block; font: 500 .68rem/1.7 var(--mono); font-style: normal; padding: 0 6px; border-radius: 4px; background: var(--accent-bg); color: var(--accent); }
 
 .contact { margin: 0; display: grid; gap: 0; }
@@ -330,7 +335,7 @@ html[lang^="zh"] .foot__sig { font-style: normal; font-weight: 600; font-size: 1
   .gallery a { border-radius: 8px; }
   .postnav { grid-template-columns: 1fr 1fr; }
   .lede { font-size: 1.75rem; }
-  html[lang^="zh"] .lede { font-size: 1.45rem; }
+  html[lang^="zh"] .lede { font-size: 1.55rem; }
   .phead h1 { font-size: 2.4rem; }
 }
 
@@ -357,7 +362,7 @@ html[lang^="zh"] .foot__sig { font-style: normal; font-weight: 600; font-size: 1
   .side .lang { margin-top: auto; align-self: flex-start; }
   .intro { padding-top: 0; }
   .lede { font-size: 2rem; line-height: 1.28; }
-  html[lang^="zh"] .lede { font-size: 1.6rem; }
+  html[lang^="zh"] .lede { font-size: 1.75rem; }
   .sec { margin-top: 56px; }
   .phead { padding-top: 0; }
   .pubtools { top: 0; margin: 16px 0 0; padding: 12px 0; }

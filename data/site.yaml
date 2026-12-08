@@ -1,7 +1,7 @@
 # Shared across both languages.
 email: sges@mail.sysu.edu.cn      # school mailbox from the SYSU profile; replace with a personal address if preferred
 phone: "+86-756-3668354"
-photo: images/avatar.svg          # replace with images/avatar.jpg (portrait, 4:5)
+photo: images/avatar.webp
 cv:                               # files in static/uploads/; leave empty to hide the button
   en: ""
   zh: ""
